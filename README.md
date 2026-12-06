@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GramSetu 🌿
 
 **Smart Gram Panchayat E-Governance and Citizen Service Delivery Platform**
@@ -252,3 +253,7 @@ Not for commercial use. Not an official government service.
 ---
 
 *Built with ❤️ as a BCA University Project — GramSetu*
+=======
+# GramSetu
+An E-Governance site for Rural and Remote areas .
+>>>>>>> d0f59b6a1fec674193767227ffeed6dbdcdf8bdd
